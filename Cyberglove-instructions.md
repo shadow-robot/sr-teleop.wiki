@@ -13,7 +13,7 @@ Modify this parameter in:
 `path_to_glove: "/dev/ttyS0"`
 
 ## Commands remapping
-Edit the file in:
+Edit the parametr controller_suffix in the file:
 
 `/sr_hand/launch/advanced/srh_etherCAT_noTF.launch` 
 
@@ -24,15 +24,13 @@ Edit it to match your currently running controllers. E.g.:
 `<param name="controller_suffix" type="string" value="position_controller" />`
 
 # Run
-`sudo -s`
-
-`roslaunch cyberglove cyberglove.launch`
+    $ sudo -s
+    # roslaunch cyberglove cyberglove.launch
 
 in another terminal:
 
-`roslaunch sr_remappers remapper_glove.launch`
+    $ roslaunch sr_remappers remapper_glove.launch
 
 in another terminal we run the node that remaps the /sendupdate topic to the actual joint controllers running:
 
-`roslaunch sr_hand srh_etherCAT_noTF.launch`
-
+    $ roslaunch sr_hand srh_etherCAT_noTF.launch
