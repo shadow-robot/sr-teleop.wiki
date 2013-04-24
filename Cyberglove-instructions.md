@@ -1,0 +1,38 @@
+# Physical connection
+
+# Configuration
+## Serial port
+Find out the name of the serial port where the glove is plugged.
+
+Normally /dev/ttyUSB0 if it is a USB to serial or /dev/ttyS0 if it is a built-in serial port (equivalent to COM1 i Windows)
+
+Modify this parameter in:
+
+`/sr_config/sr_cyberglove_config/serial/serial_port.yaml`
+
+`path_to_glove: "/dev/ttyS0"`
+
+## Commands remapping
+Edit the file in:
+
+`/sr_hand/launch/advanced/srh_etherCAT_noTF.launch` 
+
+`<param name="controller_suffix" type="string" value="mixed_position_velocity_controller" />`
+
+Edit it to match your currently running controllers. E.g.:
+
+`<param name="controller_suffix" type="string" value="position_controller" />`
+
+# Run
+`sudo -s`
+
+`roslaunch cyberglove cyberglove.launch`
+
+in another terminal:
+
+`roslaunch sr_remappers remapper_glove.launch`
+
+in another terminal we run the node that remaps the /sendupdate topic to the actual joint controllers running:
+
+`roslaunch sr_hand srh_etherCAT_noTF.launch`
+
