@@ -1,1 +1,2 @@
-[How to run the cyberglove to control the Shadow Hand.](https://github.com/shadow-robot/sr-teleop/wiki/Cyberglove-instructions)
+* [[How to run the cyberglove to control the Shadow Hand | Cyberglove instructions]]
+
