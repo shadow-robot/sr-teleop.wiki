@@ -4,7 +4,7 @@
 ## Serial port
 Find out the name of the serial port where the glove is plugged.
 
-Normally /dev/ttyUSB0 if it is a USB to serial or /dev/ttyS0 if it is a built-in serial port (equivalent to COM1 i Windows)
+Normally /dev/ttyUSB0 if it is a USB to serial or /dev/ttyS0 if it is a built-in serial port (equivalent to COM1 in Windows)
 
 Modify this parameter in:
 
