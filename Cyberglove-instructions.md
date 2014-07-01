@@ -30,13 +30,26 @@ Edit it to match your currently running controllers. E.g.:
 `<param name="controller_suffix" type="string" value="position_controller" />`
 
 # Run
-    $ sudo -s
-    # roslaunch cyberglove cyberglove.launch
+
+```
+$ sudo -s
+# roslaunch cyberglove cyberglove.launch
+```
 
 in another terminal:
 
-    $ roslaunch sr_remappers remapper_glove.launch
+```
+$ roslaunch sr_remappers remapper_glove.launch
+```
 
 in another terminal we run the node that remaps the /sendupdate topic to the actual joint controllers running:
 
-    $ roslaunch sr_hand srh_etherCAT_noTF.launch
+```
+$ roslaunch sr_hand srh_etherCAT_noTF.launch
+```
+
+To control a simulated Shadow hand:
+
+```
+$ roslaunch sr_hand gazebo_arm_and_hand.launch
+```
