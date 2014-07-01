@@ -42,13 +42,13 @@ in another terminal:
 $ roslaunch sr_remappers remapper_glove.launch
 ```
 
-in another terminal we run the node that remaps the /sendupdate topic to the actual joint controllers running:
+in terminal number 3 we run the node that remaps the /sendupdate topic to the actual joint controllers running:
 
 ```
 $ roslaunch sr_hand srh_etherCAT_noTF.launch
 ```
 
-To control a simulated Shadow hand:
+To control a simulated Shadow hand in terminal number 4:
 
 ```
 $ roslaunch sr_hand gazebo_arm_and_hand.launch
