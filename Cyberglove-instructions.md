@@ -6,16 +6,22 @@ Find out the name of the serial port where the glove is plugged.
 
 Normally /dev/ttyUSB0 if it is a USB to serial or /dev/ttyS0 if it is a built-in serial port (equivalent to COM1 in Windows)
 
-Modify this parameter in:
+Modify this parameter in in the following file:
 
-`/sr_config/sr_cyberglove_config/serial/serial_port.yaml`
+```
+$ roscd sr_cyberglove_config
+$ emacs serial/serial_port.yaml
+```
 
 `path_to_glove: "/dev/ttyS0"`
 
 ## Commands remapping
-Edit the parametr controller_suffix in the file:
+Edit the parametr controller_suffix in the following file:
 
-`/sr_hand/launch/advanced/srh_etherCAT_noTF.launch` 
+```
+$ roscd sr_hand
+$ emacs launch/advanced/srh_etherCAT_noTF.launch
+```
 
 `<param name="controller_suffix" type="string" value="mixed_position_velocity_controller" />`
 
