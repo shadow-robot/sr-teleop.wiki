@@ -25,7 +25,7 @@ $ emacs launch/advanced/srh_etherCAT_noTF.launch
 
 `<param name="controller_suffix" type="string" value="mixed_position_velocity_controller" />`
 
-Edit it to match your currently running controllers. E.g.:
+Edit it to match your currently running controllers. For example:
 
 `<param name="controller_suffix" type="string" value="position_controller" />`
 
