@@ -24,9 +24,6 @@ If you need to run another type of controller, use the argument with the right v
 $ roslaunch sr_hand gazebo_arm_and_hand.launch controller_suffix:=position_controller
 ```
 
-`<param name="controller_suffix" type="string" value="mixed_position_velocity_controller" />`
-
-
 # Run
 
 ```
