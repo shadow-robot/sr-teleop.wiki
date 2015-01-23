@@ -16,18 +16,16 @@ $ emacs serial/serial_port.yaml
 `path_to_glove: "/dev/ttyS0"`
 
 ## Commands remapping
-Edit the parametr controller_suffix in the following file:
+The default controller suffix is controller_suffix="position_controller"
+
+If you need to run another type of controller, use the argument with the right value:
 
 ```
-$ roscd sr_hand
-$ emacs launch/advanced/srh_etherCAT_noTF.launch
+$ roslaunch sr_hand gazebo_arm_and_hand.launch controller_suffix:=position_controller
 ```
 
 `<param name="controller_suffix" type="string" value="mixed_position_velocity_controller" />`
 
-Edit it to match your currently running controllers. For example:
-
-`<param name="controller_suffix" type="string" value="position_controller" />`
 
 # Run
 
