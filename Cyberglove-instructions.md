@@ -55,5 +55,5 @@ $ roslaunch sr_hand srh_etherCAT_noTF.launch
 To control a simulated Shadow hand in terminal number 4:
 
 ```
-$ roslaunch sr_hand gazebo_arm_and_hand.launch
+$ roslaunch sr_hand gazebo_hand.launch
 ```
