@@ -6,15 +6,18 @@ Find out the name of the serial port where the glove is plugged.
 
 Normally /dev/ttyUSB0 if it is a USB to serial or /dev/ttyS0 if it is a built-in serial port (equivalent to COM1 in Windows)
 
-Modify this parameter in in the following file:
+Use the argument `serial_port` with the launchfile (if it's different than the default value /dev/ttyUSB0):
 
 ```
-$ roscd sr_cyberglove_config
-$ emacs serial/serial_port.yaml
+roslaunch cyberglove cyberglove.launch serial_port:=/dev/ttyUSB0
 ```
 
-`path_to_glove: "/dev/ttyS0"`
+## Glove version
+This Cyberglove driver supports Cyberglove II and Cyberglove III. By default the driver uses version 2. To use a Cyberglove 3, use the argument `version` with the launchfile:
 
+
+
+ 
 ## Commands remapping
 The default controller suffix is controller_suffix="position_controller"
 
