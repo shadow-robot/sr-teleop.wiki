@@ -9,13 +9,15 @@ Normally /dev/ttyUSB0 if it is a USB to serial or /dev/ttyS0 if it is a built-in
 Use the argument `serial_port` with the launchfile (if it's different than the default value /dev/ttyUSB0):
 
 ```
-roslaunch cyberglove cyberglove.launch serial_port:=/dev/ttyUSB0
+roslaunch cyberglove cyberglove.launch serial_port:=/dev/ttyUSB1
 ```
 
 ## Glove version
 This Cyberglove driver supports Cyberglove II and Cyberglove III. By default the driver uses version 2. To use a Cyberglove 3, use the argument `version` with the launchfile:
 
-
+```
+roslaunch cyberglove cyberglove.launch version:=3
+```
 
  
 ## Commands remapping
@@ -32,6 +34,10 @@ $ roslaunch sr_hand gazebo_arm_and_hand.launch controller_suffix:=position_contr
 ```
 $ sudo -s
 # roslaunch cyberglove cyberglove.launch
+
+(or using any arguments you need)
+
+# roslaunch cyberglove cyberglove.launch serial_port:=/dev/ttyUSB1 version:=3
 ```
 
 in another terminal:
